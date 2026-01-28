@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="Viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Titulo da minha pagina</title>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Título principal</h1>
+    </header>
+
+
+    <!-- Formularios -->
+
+    <form action="/cadastro" method="post" onsubmit="alert('Formulário enviado' + ' ' + document.getElementById('nome').value);">
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Digite seu email">
+
+        <input type="number" min="18" max="95" name="idade" id="idade" placeholder="Idade">
+
+        <input type="tel" name="telefone" id="telefone" placeholder="(99)99999-9999">
+
+        <input type="color" name="color" id="color">
+
+        <input type="range" min="0" max="100" name="volume" id="volume" >
+
+        <input type="file" name="arquivo" id="arquivo" value="Enviar arquivo">
+
+        <input type="checkbox" name="aceito" id="aceito">
+        <label for="aceito">Aceitos os termos</label>
+
+        <br><br>
+
+        <input type="radio" name="talher" id="garfo" value="Garfo">
+        <label for="garfo">Garfo</label>
+        <input type="radio" name="talher" id="colher" value="Colher">
+        <label for="colher">Colher</label>
+
+        <br><br>
+
+        <input type="reset" value="Reset">
+
+        <br><br>
+        <label for="cidade">Cidade</label>
+        <select name="cidade" id="cidade">
+            
+            <option value="">Selecione...</option>
+            <option value="sp">São Paulo</option>
+            <option value="bh">Belo Horizonte</option>
+            <option value="vca">Vitória da Conquista</option>
+            <option value="ssa">Salvador</option>
+        
+        </select>
+
+        <br><br>
+        <input type="submit" value="Enviar">
+
+    </form>
+
+    <form action="/login" method="post" autocomplete="on" novalidate>
+        <label for="login">Login:</label>
+        <input type="text" name="login" id="login" required>
+
+        <label for="password">Senha:</label>
+        <input type="password" name="password" id="password" required>
+
+        <input type="submit" value="Realizar login" id="Realizar login">
+
+    </form> 
+
+    <h1>Subtítulo 1</h1>
+    <h2>Subtítulo 2</h2>
+    <h3>Subtítulo 3</h3>
+    <h4>Subtítulo 4</h4>
+    <h5>Subtítulo 5</h5>
+    <h6>Subtítulo 6</h6>
+
+
+
+    <h2>Paragrafo 2</h2>
+    <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+    In quae quod sunt nostrum unde, officia aliquam quibusdam.
+    Nobis libero expedita, quidem excepturi rerum sapiente eius possimus voluptas fuga voluptatem fugiat.
+    </p>
+
+    <br><br><br>
+
+<h2>Paragrafo 3</h2>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+Deleniti, inventore numquam. Qui, laborum aliquid veritatis sequi molestiae quam culpa et ut optio labore! <strong>sapiente natus fugit</strong> Obcaecati quibusdam consectetur doloremque mollitia molestiae ea.</p>
+
+
+    <h2>Minhas Stacks</h2>
+    <ol>
+        <li>Dart</li>
+        <li>C# Net</li>
+        <li>JAva</li>
+        <li>JAvascript</li>
+        <li>PHP</li>
+     <ol>
+    
+        <br><br>
+    
+        <a href="malito:luizfmsilva29082005@gmail">luizfmsilva29082005@gmail</a>
+      
+        <br><br>
+    
+        <img width="1000" src="https://moonbh.com.br/wp-content/uploads/2026/01/paqueta-flamengo-ilustracao.jpg"/>
+
+</body>
+
+</html>
